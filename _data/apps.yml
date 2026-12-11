@@ -8,7 +8,7 @@
 # - privacy:     プライバシーポリシー
 - id: hitokago
   name: ひとかご - 買い物リスト・お買い物メモ
-  subtitle: カゴ付きで買い忘れ防止。売り場順・共有・広告なし
+  subtitle: カゴ付きで買い忘れ防止。売り場順・共有に対応、広告なし
   summary: 買い忘れを防ぐ iPhone の買い物リストです。家で商品を追加し、お店では手に取った商品をカゴに入れながら回れます。
   app_store_id: 6829760587
   guide: https://nog-yo.github.io/hitokago-guide/
