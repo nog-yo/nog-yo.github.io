@@ -9,7 +9,7 @@
 - id: hitokago
   name: ひとかご - 買い物リスト・お買い物メモ
   subtitle: カゴ付きで買い忘れ防止。売り場順・共有に対応、広告なし
-  summary: 手に取った商品をタップすると、売り場ごとにあと何を買えばいいか分かります。リストを共有して、手分けして買うこともできます。
+  summary: 手に取った商品をタップすると、あと何を買えばいいかがひと目で分かります。
   app_store_id: 6829760587
   guide: https://nog-yo.github.io/hitokago-guide/
   privacy: https://nog-yo.github.io/hitokago-guide/privacy/
