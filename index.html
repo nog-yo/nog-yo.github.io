@@ -11,7 +11,8 @@ layout: default
 
   <section class="apps" aria-labelledby="apps-title">
     <h2 id="apps-title">アプリ</h2>
-    <ul class="app-list">
+    {% comment %}list-style: none でも Safari が一覧として読み上げるように role を付ける{% endcomment %}
+    <ul class="app-list" role="list">
       {% for app in site.data.apps %}
       <li class="app">
         <img class="app-icon" src="{{ '/images/apps/' | append: app.id | append: '.png' | relative_url }}" alt="" width="72" height="72">
@@ -27,6 +28,11 @@ layout: default
         </div>
       </li>
       {% endfor %}
+      {% comment %}次のアプリの予告。公開するまで名前は出さず、アイコンは点線の縁取りだけにする{% endcomment %}
+      <li class="app app-upcoming">
+        {% include next-app-icon.svg %}
+        <p class="app-upcoming-text" lang="en">Coming soon ...</p>
+      </li>
     </ul>
   </section>
 </main>

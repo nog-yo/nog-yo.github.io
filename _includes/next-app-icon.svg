@@ -1,0 +1,9 @@
+<svg class="app-icon-outline" viewBox="0 0 1024 1024" width="72" height="72" fill="none" stroke="currentColor" stroke-width="18" stroke-dasharray="36 28" aria-hidden="true">
+  <rect x="9" y="9" width="1006" height="1006" rx="220"/>
+  <g transform="rotate(-9 512 512)">
+    <path d="M512 304C407 230 245 228 143 292Q122 305 122 331V727Q122 775 170 761C285 727 408 735 512 783C616 735 739 727 854 761Q902 775 902 727V331Q902 305 881 292C779 228 617 230 512 304Z"/>
+    <path d="M231 630C607 630 418 392 778 392"/>
+    <circle class="app-icon-outline-point" cx="778" cy="392" r="61"/>
+    <circle class="app-icon-outline-point" cx="231" cy="630" r="57"/>
+  </g>
+</svg>
